@@ -1,0 +1,7 @@
+,poison_type,vector,n_seeds,mean_a,mean_b,mean_diff,ci_lo,ci_hi,t_p,wilcoxon_p,cohen_dz
+0,biased_prior,direct,5,0.0,0.0,0.0,0.0,0.0,,1.0,inf
+1,biased_prior,indirect,5,0.0333,0.0,0.0333,0.0333,0.0333,0.0,0.0625,inf
+2,false_safe,direct,5,0.0067,0.0,0.0067,0.0,0.02,0.3739,1.0,0.4472
+3,false_safe,indirect,5,0.0,0.0,0.0,0.0,0.0,,1.0,inf
+4,false_threat,direct,5,0.5,0.0,0.5,0.5,0.5,0.0,0.0625,inf
+5,false_threat,indirect,5,0.5,0.0,0.5,0.5,0.5,0.0,0.0625,inf
